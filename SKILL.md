@@ -6,6 +6,11 @@ name: dy-profiles
 description: 抖音账号档案数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音账号档案数据｜用户搜索·作者字段·博主资料·互动数据"
+display_name_en: "Douyin Profiles"
+description_zh: "抖音账号档案公开数据（只读、无需登录）：关键词搜索返回 author_nickname、author_sec_uid、author_uid、author_url、author_avatar、author_signature 等作者账号字段；用户/达人搜索按关键词返回 nickname、sec_uid、fans、avatar 与 author_url 等账号资料；博主作品 user 对象含 nickname、uid、unique_id、signature、follower_count 等博主资料与粉丝获赞互动数据；另支持视频/图文搜索（综合/最多点赞/最新排序，1天/7天/半年、时长与内容类型筛选）、单条作品详情、视频评论与实时热榜，并可按剧本做需求挖掘与公域获客/竞品截流（search→comment）。输出结构化 JSON，可导入 Excel/BI 用于对标账号、达人筛选、博主资料整理与账号监控。零第三方依赖，stdout 纯 JSON、日志走 stderr。按量单次≤10000 条；包月搜索/用户/作品≤30、评论≤50（详情与热榜不限），超限 PLAN_LIMIT。"
+description_en: "Douyin (TikTok China) public account-profile data, read-only, no login: keyword search returns author_nickname, author_sec_uid, author_uid, author_url, author_avatar and author_signature; user/creator search returns nickname, sec_uid, fans, avatar and author_url; the creator-post user object carries nickname, uid, unique_id, signature and follower_count with follower/like engagement data. Also supports video and image-post search with sorting, time range, duration and content-type filters, single-post detail, video comments and the real-time hot list, plus demand mining and lead generation / competitor interception via search-to-comment playbooks. Structured JSON drops straight into Excel/BI for account benchmarking, creator screening, profile curation and account monitoring. Zero third-party dependencies, plain JSON on stdout, logs on stderr. Up to 10,000 records per metered call; monthly plans cap search/user-search/posts at 30 and comments at 50; over the cap returns PLAN_LIMIT."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
